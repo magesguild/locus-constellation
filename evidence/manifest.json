@@ -127,12 +127,21 @@
     },
     {
       "path": "ledgers/EVIDENCE_LEDGER.md",
-      "sha256": "ed8f719bd1817c1db4b26982a0a901d7df3af45d22ed54bdd0ee6a8ed2e3239f",
+      "sha256": "ab8b2c7c611866bf9121c2bbaf488d7caf00690fa5cf1f22bbc309c6ba862c2d",
       "class": "ledger",
       "authorship": "Thalia Ephemera; working ledger",
       "evidence_status": "interpretation",
       "updated_on": "2026-08-23",
       "limitations": ["working ledger; independent evidence review pending"]
+    },
+    {
+      "path": "ledgers/EXECUTION_INFORMATION_FLOW_LEDGER.md",
+      "sha256": "8f1e95c1cf5eed678e23422e279bdbf7dcefb609cf4f8c5f48ad7d8692388c24",
+      "class": "ledger",
+      "authorship": "Thalia Ephemera; documentary reconstruction",
+      "evidence_status": "interpretation",
+      "updated_on": "2026-08-23",
+      "limitations": ["incomplete until execution and access records are recovered"]
     },
     {
       "path": "corrections/CORRECTION_2026-08-23_001.md",
@@ -163,7 +172,7 @@
     },
     {
       "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.1.md",
-      "sha256": "eb481561ef16c785d48aa09b2bd4047adbca3acfd0a27f9139bcc354d89438e4",
+      "sha256": "f3ee72b3ab826c3caeca0d578d9115fee16651419ebad9dc7622508c52968d12",
       "class": "design",
       "authorship": "team design document; author metadata requires later completion",
       "evidence_status": "design",

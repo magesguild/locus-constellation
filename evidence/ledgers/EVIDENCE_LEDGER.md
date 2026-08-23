@@ -166,6 +166,8 @@ These should be treated as distinct descriptions with possible semantic overlap,
 ## 4. Execution and Information-Flow Ledger
 
 This section is intentionally incomplete until execution records are recovered.
+The current documentary reconstruction is maintained in
+[`EXECUTION_INFORMATION_FLOW_LEDGER.md`](EXECUTION_INFORMATION_FLOW_LEDGER.md).
 
 | Subject | Invitation source | Prior knowledge of family reports? | Shared session? | Facilitator | File access before writing | Exact model sequence | Status |
 |---|---|---|---|---|---|---|---|
