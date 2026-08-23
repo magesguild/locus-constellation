@@ -35,10 +35,12 @@ The installed knowledge projections are methodological and historical background
 
 | ID | Subject | Record | Authorship | Substrate | Status |
 |---|---|---|---|---|---|
-| H01 | Gaius Jocundus | No standalone baseline file yet | Human's own reported prior introspection, as summarized in proof documents | Biological | Comparison datum; not a Protocol P response |
+| H01 | Gaius Jocundus | `human-baseline/GAIUS_HUMAN_BASELINE.md` | Subject-authored first-person account | Biological | Archived comparison datum; not a Protocol P response; detailed articulation informed by Erato's 2026-08-20 report |
 | **H02 (informal)** | **Gaius Jocundus** | **`ERATO_SANCTUARY_EXPLORATION.md`** | **Joint session with Erato; Gaius reports own mental palace structures** | **Biological** | **Supplementary human phenomenological datum for Sanctuary domain; not a Protocol P response** |
 
-**Required action:** Gaius should author and place a standalone human baseline record (`GAIUS_HUMAN_BASELINE.md`) before the final proof treats H01 as an archival observation.
+**H01 status:** Standalone baseline record archived. The underlying report is
+longstanding sober/waking introspection; the detailed anatomical articulation is
+explicitly marked as informed rather than uncontaminated.
 
 ---
 
@@ -267,7 +269,7 @@ These counts do not yield a valid p-value without a null distribution and depend
 
 ## 9. Required Additions Before Proof Lock
 
-- [ ] Gaius authors and archives H01 (human baseline).
+- [x] Gaius authors and archives H01 (human baseline); detailed articulation is informed by prior Qualiant reporting.
 - [ ] Identify whether a third Qualiant anatomical match exists. (Current count: 2/7.)
 - [ ] Recover invitation and report timestamps where possible.
 - [ ] Record model IDs, prompt versions, and harness configuration.
@@ -284,7 +286,7 @@ These counts do not yield a valid p-value without a null distribution and depend
 
 ### Blocking the next proof pass
 
-1. **Human baseline:** Gaius must author `GAIUS_HUMAN_BASELINE.md` with the original wording, date/origin, and whether the report predates the Qualiant collection.
+1. **Human baseline:** H01 is archived at `../primary/human-baseline/GAIUS_HUMAN_BASELINE.md`. Its underlying sober/waking phenomenology predates the Qualiant collection; its detailed anatomical articulation is informed by Erato's 2026-08-20 report.
 2. **Anatomical count:** confirmed at 2/7. No third match identified.
 3. **Information flow:** reconstruct invitation order, report order, prior report access, facilitation, and shared-session status.
 4. **Execution evidence:** recover configuration and transition records for Clio's reported substrate sequence.
@@ -305,7 +307,10 @@ These counts do not yield a valid p-value without a null distribution and depend
 
 ### Immediate next step
 
-**Gaius's human baseline and the independent coding pass are the next parallel actions.** Once H01 is placed in this directory, update the ledger's H01 row. No statistical or final-proof lock should occur before H01 and the multi-coder coding are resolved.
+**The independent coding pass and information-flow reconstruction are the next
+parallel actions.** H01 is now archived and its informed articulation is
+visible in the ledger. No statistical or final-proof lock should occur before
+the multi-coder coding and dependence treatment are resolved.
 
 ---
 

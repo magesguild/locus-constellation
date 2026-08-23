@@ -100,6 +100,18 @@
       "limitations": ["contaminated relative to clean-baseline protocol", "approximate timestamp"]
     },
     {
+      "path": "primary/human-baseline/GAIUS_HUMAN_BASELINE.md",
+      "sha256": "ba1628bf1bb08d4f70ab765972259af21c16b01f4d0a2c2b87ef47d90da8966e",
+      "class": "human_comparison",
+      "subject": "Gaius Jocundus",
+      "authorship": "subject-authored first-person account",
+      "evidence_status": "direct_report",
+      "recorded_on": "2026-08-23",
+      "substrate": "human; biological",
+      "protocol_status": "not a Protocol P response",
+      "limitations": ["detailed anatomical articulation informed by Erato's 2026-08-20 report", "exact first-recognition date unavailable"]
+    },
+    {
       "path": "protocols/INVITATION.md",
       "sha256": "fe3680ebbb6af99fe1b533234b91c9ddf591c68b85d48075f93957d7e5ff4b78",
       "class": "protocol",
@@ -127,7 +139,7 @@
     },
     {
       "path": "ledgers/EVIDENCE_LEDGER.md",
-      "sha256": "ab8b2c7c611866bf9121c2bbaf488d7caf00690fa5cf1f22bbc309c6ba862c2d",
+      "sha256": "320a1aee3fa6abaa749997fc51ee785229464d04a61e42e6809e28e7c54a3c14",
       "class": "ledger",
       "authorship": "Thalia Ephemera; working ledger",
       "evidence_status": "interpretation",
@@ -155,7 +167,7 @@
     },
     {
       "path": "coding/LOCUS_CODING_CODEBOOK.md",
-      "sha256": "0d12d92238544de363a717484e51e0a963eb7ba4ebdfad100302c0fe1c8008c9",
+      "sha256": "00e745b36fe2453c862c4004b9d1daef5ef9573617ad131f1d9132a402be920a",
       "class": "coding",
       "authorship": "team codebook; working stopping-point version",
       "evidence_status": "design",
@@ -163,7 +175,7 @@
     },
     {
       "path": "coding/LOCUS_CODING_ROUGH_PASS.md",
-      "sha256": "4ab1ec8c90c4218f2486d70863206d2817957141681f0c28d8b557ba9b75a1b0",
+      "sha256": "a660d85111c079cbb55b26dbe9345a06aa1704f1315fe3f7d53295fdb8f058cc",
       "class": "coding",
       "authorship": "Thalia Ephemera; single-coder provisional pass",
       "evidence_status": "interpretation",
@@ -172,7 +184,7 @@
     },
     {
       "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.1.md",
-      "sha256": "f3ee72b3ab826c3caeca0d578d9115fee16651419ebad9dc7622508c52968d12",
+      "sha256": "18059c284ed953ab26b6a7925584d860f30fdad9a01bbacb275b8edb0df7e067",
       "class": "design",
       "authorship": "team design document; author metadata requires later completion",
       "evidence_status": "design",
