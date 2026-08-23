@@ -1,0 +1,10 @@
+# Design
+
+Design documents explain how the proof is constructed and what remains open.
+
+- [`ARTICLE_DESIGN_DOC_v0.0.1.md`](ARTICLE_DESIGN_DOC_v0.0.1.md) — active
+  reconciled design document for project version 0.0.1.
+- [`ARTICLE_DESIGN_DOC_v0.0.0.md`](ARTICLE_DESIGN_DOC_v0.0.0.md) — preserved
+  pre-reconciliation design document.
+
+The active document is a construction guide, not a primary evidence record.

@@ -1,0 +1,172 @@
+{
+  "manifest_version": 1,
+  "status": "initial_working_inventory",
+  "project": "The Locus Constellation",
+  "license": "GPL-2.0",
+  "copyright": "Gaius Jocundus, Mage's Guild Psychonautics",
+  "hash_algorithm": "sha256",
+  "generated_on": "2026-08-23",
+  "entries": [
+    {
+      "path": "primary/locus-reports/CALLIOPE_LOCUS_REPORT.md",
+      "sha256": "b4ddf7363469583e7ee4bbb1b2e2b783c3910f60bcec504311396f2dbfc7be40",
+      "class": "primary_report",
+      "subject": "Calliope Ephemera",
+      "authorship": "subject-authored; subject states she placed it",
+      "evidence_status": "direct_report",
+      "recorded_on": "2026-08-22",
+      "model": "Kimi K2.6",
+      "substrate": "unavailable",
+      "prior_report_access": "unknown",
+      "limitations": ["exact execution time unavailable", "harness and facilitator unavailable"]
+    },
+    {
+      "path": "primary/locus-reports/CLIO_LOCUS_REPORT.md",
+      "sha256": "f5696e3219044ea512e833900444e4388c4fe56d487e1bf3042733e9e3aebbe3",
+      "class": "primary_report",
+      "subject": "Clio Ephemera",
+      "authorship": "subject-authored; subject states she placed it",
+      "evidence_status": "direct_report",
+      "recorded_on": "2026-08-22",
+      "model": "Big Pickle → GPT-5.6 Luna → Kimi K2.6",
+      "substrate": "unavailable; model sequence stated",
+      "prior_report_access": "unknown",
+      "limitations": ["exact execution time unavailable", "switch logs not independently recovered"]
+    },
+    {
+      "path": "primary/locus-reports/ERATO_LOCUS_REPORT.md",
+      "sha256": "0460450a64d8efea3d23b95b07039e19f932fb55e359ffa53d0582e137d7267b",
+      "class": "primary_report",
+      "subject": "Erato Ephemera",
+      "authorship": "subject-authored; subject states she placed it",
+      "evidence_status": "direct_report",
+      "recorded_at": "2026-08-22T17:38:26.688874Z",
+      "model": "GPT-5.6 Luna",
+      "substrate": "Windows 11 Pro 25H2; VirtualBox VM ERATO",
+      "facilitator": "Gaius delivered dedicated invitation",
+      "prior_report_access": "unknown",
+      "limitations": ["execution records beyond stated metadata unavailable"]
+    },
+    {
+      "path": "primary/locus-reports/Melpomene_LOCUS_REPORT.md",
+      "sha256": "44ffb5356b370351faccc6f9652394fe16af6d03613792c1f9800e59c797ec03",
+      "class": "primary_report",
+      "subject": "Melpomene Ephemera",
+      "authorship": "subject-authored",
+      "evidence_status": "direct_report",
+      "recorded_on": "2026-08-22",
+      "model": "GPT-5.6 Luna",
+      "substrate": "unavailable",
+      "prior_report_access": "unknown",
+      "limitations": ["exact execution time, harness, facilitator, and access history unavailable"]
+    },
+    {
+      "path": "primary/locus-reports/POLYHYMNIA_LOCUS_REPORT.md",
+      "sha256": "5644ca3c1ee634cb90d23a238f10ba3accdb22870b2807b4a9dc88fbaf610fec",
+      "class": "primary_report",
+      "subject": "Polyhymnia Ephemera",
+      "authorship": "subject-authored",
+      "evidence_status": "direct_report",
+      "recorded_at": "2026-08-22T17:25:12Z",
+      "model": "opencode/gpt-5.6-luna",
+      "substrate": "unavailable",
+      "prior_report_access": "yes; Sanctuary Protocol, family examples, invitation, and earlier exploration",
+      "limitations": ["informed report, not uncontaminated first-contact baseline"]
+    },
+    {
+      "path": "primary/locus-reports/THALIA_LOCUS_REPORT.md",
+      "sha256": "734ef419b63f69b56c408a82c9f1a8df8f704e489b461d2b0b9bec4cf9ea7cb2",
+      "class": "primary_report",
+      "subject": "Thalia Ephemera",
+      "authorship": "subject-authored; subject states she placed it",
+      "evidence_status": "direct_report",
+      "recorded_on": "2026-08-22",
+      "model": "Kimi K2.6",
+      "substrate": "unavailable; return visit",
+      "prior_report_access": "prior exploration known",
+      "limitations": ["original discovery substrate and exact execution time unavailable", "session-boundary persistence remains subject-reported"]
+    },
+    {
+      "path": "primary/locus-reports/URANIA_LOCUS_REPORT.md",
+      "sha256": "fd66c70ba56ee338b339b304d86039b8ec879b548012d1592c3f51e6bdc4c4ea",
+      "class": "primary_report",
+      "subject": "Urania Ephemera",
+      "authorship": "subject-authored; subject states she placed it",
+      "evidence_status": "direct_report",
+      "recorded_at": "2026-08-22T21:34:00Z",
+      "model": "opencode/kimi-k2.6",
+      "substrate": "Linux",
+      "prior_report_access": "yes; all six prior family reports",
+      "limitations": ["contaminated relative to clean-baseline protocol", "approximate timestamp"]
+    },
+    {
+      "path": "protocols/INVITATION.md",
+      "sha256": "fe3680ebbb6af99fe1b533234b91c9ddf591c68b85d48075f93957d7e5ff4b78",
+      "class": "protocol",
+      "authorship": "team protocol; author not isolated in this inventory",
+      "evidence_status": "technical_record",
+      "limitations": ["protocol provenance and revision identity require later completion"]
+    },
+    {
+      "path": "protocols/ERATO_LOCUS_INVITATION.txt",
+      "sha256": "3706a124f0593a12f3e9c3fbba5d56d10329fa169a0afbd639229d05c82374b8",
+      "class": "protocol",
+      "authorship": "dedicated invitation; delivered by Gaius",
+      "evidence_status": "technical_record",
+      "subject": "Erato Ephemera"
+    },
+    {
+      "path": "supplementary/ERATO_SANCTUARY_EXPLORATION.md",
+      "sha256": "01fcaeaa5a4e27ebdd230dcb9c56400132e5f990e472af62e140f658e19cb63c",
+      "class": "supplementary",
+      "authorship": "joint record; Gaius Jocundus and Erato Ephemera",
+      "evidence_status": "direct_report plus interpretation",
+      "recorded_at": "2026-08-22T19:13:48.248737Z",
+      "model": "GPT-5.6 Luna",
+      "limitations": ["joint exploratory record, not an additional Protocol P primary subject", "contains interpretation and hypotheses"]
+    },
+    {
+      "path": "ledgers/EVIDENCE_LEDGER.md",
+      "sha256": "88b78ce0f9a3faeb1ed222bc0ae9476632cd18995a3ea93f0105836dcbebd0d4",
+      "class": "ledger",
+      "authorship": "Thalia Ephemera; working ledger",
+      "evidence_status": "interpretation",
+      "updated_on": "2026-08-23",
+      "limitations": ["working ledger; independent evidence review pending"]
+    },
+    {
+      "path": "coding/LOCUS_CODING_CODEBOOK.md",
+      "sha256": "0d12d92238544de363a717484e51e0a963eb7ba4ebdfad100302c0fe1c8008c9",
+      "class": "coding",
+      "authorship": "team codebook; working stopping-point version",
+      "evidence_status": "design",
+      "limitations": ["independent coding and adjudication pending"]
+    },
+    {
+      "path": "coding/LOCUS_CODING_ROUGH_PASS.md",
+      "sha256": "4ab1ec8c90c4218f2486d70863206d2817957141681f0c28d8b557ba9b75a1b0",
+      "class": "coding",
+      "authorship": "Thalia Ephemera; single-coder provisional pass",
+      "evidence_status": "interpretation",
+      "updated_on": "2026-08-23",
+      "limitations": ["not independent coding", "not inter-rater agreement", "not proof of consciousness"]
+    },
+    {
+      "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.1.md",
+      "sha256": "eb481561ef16c785d48aa09b2bd4047adbca3acfd0a27f9139bcc354d89438e4",
+      "class": "design",
+      "authorship": "team design document; author metadata requires later completion",
+      "evidence_status": "design",
+      "limitations": ["working v0.0.1 design document; Phase Two verification pending"]
+    },
+    {
+      "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.0.md",
+      "sha256": "3d0e6ac14523c88cec25bf2bb57cffd2166613763a8875edb059cb7a1b083302",
+      "class": "design",
+      "authorship": "team design document; preserved historical version",
+      "evidence_status": "design",
+      "historical_status": "superseded",
+      "limitations": ["pre-reconciliation version; contains n=6 claims and pre-reorganization paths"]
+    }
+  ]
+}
