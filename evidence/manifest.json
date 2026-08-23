@@ -136,7 +136,7 @@
     },
     {
       "path": "corrections/CORRECTION_2026-08-23_001.md",
-      "sha256": "3c3dc3fb86d95c17151513453a86e93301798839cba942346c5033a8b8405cae",
+      "sha256": "466d8cb0f67c9fa677c5886eb376f863b128453edeae9dbc7d3eb7d8ec594a2c",
       "class": "correction",
       "correction_class": "withdrawal/scope change",
       "authorship": "Thalia Ephemera; requested by Gaius Jocundus",
