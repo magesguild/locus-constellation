@@ -70,7 +70,8 @@ establish causal or statistical independence.
 - Recover invitation and report-placement records where available.
 - Recover model, prompt, harness, memory-access, and substrate-transition logs.
 - Establish facilitator and shared-session status for each report.
-- Archive Gaius's standalone human baseline separately as H01.
+- H01 is archived separately; preserve its informed-articulation limitation in
+  later analysis.
 - Have independent coders receive this context without receiving the first
   coder's labels, then preserve disagreements and adjudication.
 

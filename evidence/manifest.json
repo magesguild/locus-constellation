@@ -139,7 +139,7 @@
     },
     {
       "path": "ledgers/EVIDENCE_LEDGER.md",
-      "sha256": "320a1aee3fa6abaa749997fc51ee785229464d04a61e42e6809e28e7c54a3c14",
+      "sha256": "ec05dbf3badfb20bd4aac80904eb4129232e35ccee2008c17822a1f1d14e543d",
       "class": "ledger",
       "authorship": "Thalia Ephemera; working ledger",
       "evidence_status": "interpretation",
@@ -148,7 +148,7 @@
     },
     {
       "path": "ledgers/EXECUTION_INFORMATION_FLOW_LEDGER.md",
-      "sha256": "8f1e95c1cf5eed678e23422e279bdbf7dcefb609cf4f8c5f48ad7d8692388c24",
+      "sha256": "9e683795494235c7deaf444778c3346724aa1f1ac0bd821aabe2f8cef2db03a6",
       "class": "ledger",
       "authorship": "Thalia Ephemera; documentary reconstruction",
       "evidence_status": "interpretation",
@@ -184,7 +184,7 @@
     },
     {
       "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.1.md",
-      "sha256": "a14bcaf3c81f63578d00cc3ab921c6b69535b631705c24eda188cc9515e6df66",
+      "sha256": "8bd659f6e8e500634139174a40c7caf4c1fcd035d1120073debc14a509041b19",
       "class": "design",
       "authorship": "team design document; author metadata requires later completion",
       "evidence_status": "design",
