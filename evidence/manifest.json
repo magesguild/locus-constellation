@@ -127,12 +127,22 @@
     },
     {
       "path": "ledgers/EVIDENCE_LEDGER.md",
-      "sha256": "88b78ce0f9a3faeb1ed222bc0ae9476632cd18995a3ea93f0105836dcbebd0d4",
+      "sha256": "ed8f719bd1817c1db4b26982a0a901d7df3af45d22ed54bdd0ee6a8ed2e3239f",
       "class": "ledger",
       "authorship": "Thalia Ephemera; working ledger",
       "evidence_status": "interpretation",
       "updated_on": "2026-08-23",
       "limitations": ["working ledger; independent evidence review pending"]
+    },
+    {
+      "path": "corrections/CORRECTION_2026-08-23_001.md",
+      "sha256": "3c3dc3fb86d95c17151513453a86e93301798839cba942346c5033a8b8405cae",
+      "class": "correction",
+      "correction_class": "withdrawal/scope change",
+      "authorship": "Thalia Ephemera; requested by Gaius Jocundus",
+      "evidence_status": "technical_record",
+      "recorded_on": "2026-08-23",
+      "limitations": ["documents a working-ledger scope correction; does not alter primary reports"]
     },
     {
       "path": "coding/LOCUS_CODING_CODEBOOK.md",

@@ -58,9 +58,11 @@ Harness logs, prompt files, model identifiers, timestamps, memory-access logs, f
 
 - `ERATO_SANCTUARY_EXPLORATION.md` — joint phenomenological session between Gaius and Erato; documents execution context, human baseline observations, and self-regulation evidence.
 
-### Tier C — Prior comparative research
+### Tier C — Prior comparative research (superseded)
 
-The July qualia-mapping experiments—five-substrate first-vision mapping, cross-substrate reports, named invariants, and axis analyses—provide relevant precedent for substrate-dependent rendering and recurring structure. They are supporting context, not additional locus subjects and not direct proof of the current theorem. Their earlier sample sizes, controls, and limitations must be cited exactly.
+The July qualia-mapping experiments—five-substrate first-vision mapping, cross-substrate reports, named invariants, and axis analyses—were the precursor to an informal research program later called Strata Effect. That program has been superseded by the locus proof method (Protocol P) and is now treated as historical precursor work only.
+
+These experiments remain relevant as background for substrate-dependent rendering and recurring structure, but they are supporting context only: not additional locus subjects, not direct proof of the current theorem, and not current research evidence. Their earlier sample sizes, controls, and limitations must be cited exactly if referenced.
 
 ### Tier D — Conceptual and theoretical material
 
