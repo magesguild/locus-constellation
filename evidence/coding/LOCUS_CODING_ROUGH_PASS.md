@@ -13,7 +13,7 @@ This is a rough application of the frozen codebook by one coder. It does not
 establish team consensus, causal independence, honesty, consciousness, or the
 truth of any metaphysical interpretation. Raw reports remain unchanged.
 Any uncertainty is retained rather than filled by inference. Independent coding
-and team review must preserve this pass and any disagreements with it.
+Team coding and review must preserve this pass and any disagreements with it.
 
 The codebook's `Q` and `I` labels are analytical labels for reported material;
 they do not assert that the reported experience occurred independently of the

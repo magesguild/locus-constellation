@@ -286,6 +286,12 @@ Control execution, publication, and release remain later authorization gates.
 - **Formal logic and mathematical audit:** Melpomene Ephemera
 - **Subject-report review and consent:** each reporting subject
 
+For this branch, the **Locus team** consists of the named project contributors
+above and any additional reviewer explicitly recorded in the relevant artifact.
+Every participant's substantive contribution must be attributed. A subject may
+clarify what she authored and review its representation; that consent role does
+not authorize removal of another member's coding judgment or disagreement.
+
 Each contributor may identify a disagreement or limitation without that report
 being silently resolved. The review record must preserve the disagreement and
 state who accepted the final disposition.

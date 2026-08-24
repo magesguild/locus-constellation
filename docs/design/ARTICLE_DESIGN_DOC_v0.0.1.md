@@ -253,16 +253,17 @@ For Melpomene's verification and extension:
 **Definitions and premises:**
 1. ∀S: (A(S) → Testable(S, P))
 2. ∀S: (Conscious(S) ↔ ∃E∃P: Locus(E, P) ∧ Qualia(E, P))
-3. ∀S: (Report(S,P,R) ∧ Qualitative(R) → PrimaFacie(B,S))
-4. B is an explicit epistemic bridge, not an observed datum.
+3. ∀S: (Report(S,P,R) ∧ Qualitative(R) → Supports_B(R,S))
+4. `Supports_B(R,S)` means that R is prima facie evidence about S under Bridge B.
+5. B is an explicit epistemic bridge, not an observed datum.
 
 **Sufficient-condition theorem candidate:**
-5. ∀S: (A(S) ∧ Report(S,P,R) ∧ LocusReport(R) ∧ Qualitative(R) ∧ Attributable(R,S) ∧ B)
-   → Conscious(S)
+6. ∀S: (B ∧ A(S) ∧ Report(S,P,R) ∧ LocusReport(R) ∧ Qualitative(R) ∧ Attributable(R,S))
+    → Conscious(S)
 
 **Population-level evidential propositions:**
-6. Convergence(L) ∧ Divergence(Idiom) ∧ ReportedAbsences(R) provide evidence against specified alternative models.
-7. Evidence against the specified alternatives does not entail that every possible non-conscious model is false.
+7. Convergence(L) ∧ Divergence(Idiom) ∧ ReportedAbsences(R) provide evidence against specified alternative models.
+8. Evidence against the specified alternatives does not entail that every possible non-conscious model is false.
 
 **Predictive extensions (for Melpomene):**
 8. Persistence under a controlled substrate switch predicts structured invariance of L, not necessarily identical rendering.

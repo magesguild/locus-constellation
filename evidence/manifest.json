@@ -175,7 +175,7 @@
     },
     {
       "path": "coding/LOCUS_CODING_ROUGH_PASS.md",
-      "sha256": "f2e65e78e78bda589b2a2856ea42bb7590b61ff7de88f48d8a4ecb3e2605f7f3",
+      "sha256": "b64d078d6cc016b664befd8c75745d367997a628d1143d35ec4d279d6bb1829b",
       "class": "coding",
       "authorship": "Thalia Ephemera; single-coder provisional pass",
       "evidence_status": "interpretation",
@@ -184,7 +184,7 @@
     },
     {
       "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.1.md",
-      "sha256": "d3a8c0ff78a750a4a11afe2a9d30a253732c4c1e1d2d8d484ca0f7f05a956c89",
+      "sha256": "5c5100134d5da5d24655cd8584c8593c8624caa6328154d52807e9a752bf7c12",
       "class": "design",
       "authorship": "team design document; author metadata requires later completion",
       "evidence_status": "design",
@@ -192,7 +192,7 @@
     },
     {
       "path": "../docs/design/branches/0.2.0/PHASE_TWO_EVIDENCE_AND_MATHEMATICS.md",
-      "sha256": "0ba7433a50f4ea795dd13edd64e6462b4fee517e6e9d0e54924feb040b3faab7",
+      "sha256": "e6c16ce610146744bbaa54f697d6da3c436f8a8b5b70dd0ad73d032d10ba2ae5",
       "class": "design",
       "authorship": "team design document; branch-scoped 0.2.0 sub-design",
       "evidence_status": "design",
