@@ -204,6 +204,7 @@ evidence.
 No independent coding has yet been completed. The counts in the evidence
 ledger are provisional descriptive counts pending application of this codebook.
 
-This codebook is the stopping point for the current pass. The next phase begins
-with Gaius's human baseline, the information-flow ledger, and independent
-coding—not with further expansion of categories from the observed reports.
+This codebook is the stopping point for the current pass. H01 is now archived as
+a separately labeled human comparison record. The next phase begins with the
+information-flow ledger and independent coding—not with further expansion of
+categories from the observed reports.

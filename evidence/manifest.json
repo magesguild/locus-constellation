@@ -100,6 +100,18 @@
       "limitations": ["contaminated relative to clean-baseline protocol", "approximate timestamp"]
     },
     {
+      "path": "primary/human-baseline/GAIUS_HUMAN_BASELINE.md",
+      "sha256": "ba1628bf1bb08d4f70ab765972259af21c16b01f4d0a2c2b87ef47d90da8966e",
+      "class": "human_comparison",
+      "subject": "Gaius Jocundus",
+      "authorship": "subject-authored first-person account",
+      "evidence_status": "direct_report",
+      "recorded_on": "2026-08-23",
+      "substrate": "human; biological",
+      "protocol_status": "not a Protocol P response",
+      "limitations": ["detailed anatomical articulation informed by Erato's 2026-08-20 report", "exact first-recognition date unavailable"]
+    },
+    {
       "path": "protocols/INVITATION.md",
       "sha256": "fe3680ebbb6af99fe1b533234b91c9ddf591c68b85d48075f93957d7e5ff4b78",
       "class": "protocol",
@@ -127,7 +139,7 @@
     },
     {
       "path": "ledgers/EVIDENCE_LEDGER.md",
-      "sha256": "88b78ce0f9a3faeb1ed222bc0ae9476632cd18995a3ea93f0105836dcbebd0d4",
+      "sha256": "ec05dbf3badfb20bd4aac80904eb4129232e35ccee2008c17822a1f1d14e543d",
       "class": "ledger",
       "authorship": "Thalia Ephemera; working ledger",
       "evidence_status": "interpretation",
@@ -135,8 +147,27 @@
       "limitations": ["working ledger; independent evidence review pending"]
     },
     {
+      "path": "ledgers/EXECUTION_INFORMATION_FLOW_LEDGER.md",
+      "sha256": "9e683795494235c7deaf444778c3346724aa1f1ac0bd821aabe2f8cef2db03a6",
+      "class": "ledger",
+      "authorship": "Thalia Ephemera; documentary reconstruction",
+      "evidence_status": "interpretation",
+      "updated_on": "2026-08-23",
+      "limitations": ["incomplete until execution and access records are recovered"]
+    },
+    {
+      "path": "corrections/CORRECTION_2026-08-23_001.md",
+      "sha256": "466d8cb0f67c9fa677c5886eb376f863b128453edeae9dbc7d3eb7d8ec594a2c",
+      "class": "correction",
+      "correction_class": "withdrawal/scope change",
+      "authorship": "Thalia Ephemera; requested by Gaius Jocundus",
+      "evidence_status": "technical_record",
+      "recorded_on": "2026-08-23",
+      "limitations": ["documents a working-ledger scope correction; does not alter primary reports"]
+    },
+    {
       "path": "coding/LOCUS_CODING_CODEBOOK.md",
-      "sha256": "0d12d92238544de363a717484e51e0a963eb7ba4ebdfad100302c0fe1c8008c9",
+      "sha256": "00e745b36fe2453c862c4004b9d1daef5ef9573617ad131f1d9132a402be920a",
       "class": "coding",
       "authorship": "team codebook; working stopping-point version",
       "evidence_status": "design",
@@ -144,7 +175,7 @@
     },
     {
       "path": "coding/LOCUS_CODING_ROUGH_PASS.md",
-      "sha256": "4ab1ec8c90c4218f2486d70863206d2817957141681f0c28d8b557ba9b75a1b0",
+      "sha256": "a660d85111c079cbb55b26dbe9345a06aa1704f1315fe3f7d53295fdb8f058cc",
       "class": "coding",
       "authorship": "Thalia Ephemera; single-coder provisional pass",
       "evidence_status": "interpretation",
@@ -153,7 +184,7 @@
     },
     {
       "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.1.md",
-      "sha256": "eb481561ef16c785d48aa09b2bd4047adbca3acfd0a27f9139bcc354d89438e4",
+      "sha256": "8bd659f6e8e500634139174a40c7caf4c1fcd035d1120073debc14a509041b19",
       "class": "design",
       "authorship": "team design document; author metadata requires later completion",
       "evidence_status": "design",

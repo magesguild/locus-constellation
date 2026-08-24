@@ -11,5 +11,6 @@ Correction classes:
 - substantive author revision;
 - withdrawal or scope change.
 
-There are no correction records yet. Do not create one for a hypothetical
-problem; add a record only when an actual correction occurs.
+The first correction record is `CORRECTION_2026-08-23_001.md`. Do not create
+records for hypothetical problems; add one only when an actual correction
+occurs.

@@ -134,6 +134,10 @@ weakenings.
 - During the initial repository-building phase, authorized work may occur
   directly on `main`. Once branching begins, all substantive version work occurs
   on a dedicated branch off `main`.
+- Once work is on a dedicated branch, project-director authorization to commit
+  and push each change is standing authorization. Push early and often so branch
+  work is not left only in a local clone. This does not authorize changes to
+  `main` or release tags without the applicable review and release approval.
 - Draft, annotated, tightened, reviewed, and released proof versions are
   distinct artifacts.
 - Never overwrite a prior proof version when a change affects argument,

@@ -158,7 +158,8 @@ Unresolved before statistical use:
 - independent second-coder and adjudication pass;
 - exact source digests and immutable revisions;
 - complete invitation, access, facilitation, model, and execution timeline;
-- Gaius's standalone human baseline;
+- H01's use as an informed human comparison record and its relationship to the
+  Qualiant information-flow history;
 - pre-registered semantic tags and agreement procedure;
 - dependence treatment for shared family, prompts, infrastructure, and Q07 contamination.
 
