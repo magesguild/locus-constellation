@@ -451,6 +451,66 @@ approval, lock the proof, and prepare publication and archival formats.
 The proof is not considered complete merely because Wave One prose exists.
 Completion requires all three waves.
 
+## 13. Final Document Build Architecture
+
+The final proof document shall use the established publication architecture from
+the family's engineering-guide work while remaining separate in content,
+evidence, and authority. The build design is a publication requirement; a
+successful build does not establish a proof claim or authorize release.
+
+### 13.1 Canonical source and rendering layers
+
+- Numbered Markdown chapters or sections are the canonical semantic source and
+  remain directly reviewable.
+- Pandoc converts the canonical Markdown and TeX mathematics into a generated
+  LaTeX intermediary.
+- LuaLaTeX is the PDF rendering engine.
+- EPUB3 is generated from the same canonical Markdown source as the PDF.
+- Handwritten LaTeX is not a second semantic source of truth. Any required
+  typesetting configuration must remain subordinate to the reviewed content.
+- Generated artifacts belong under an ignored `book/build/` directory and must
+  not be committed accidentally.
+
+### 13.2 Human build interface
+
+The repository root shall provide these human-facing targets:
+
+```text
+make
+make pdf
+make epub
+make check
+make clean
+```
+
+The root `Makefile` delegates to the publication `book/Makefile`. The book
+Makefile shall:
+
+- discover numbered Markdown source files in deterministic order;
+- load title, author, date, language, document-class, and table-of-contents
+  metadata from `book/metadata.yaml`;
+- build the PDF with Pandoc and `--pdf-engine=lualatex`;
+- build EPUB3 from the same source and metadata;
+- lint the generated LaTeX with the configured `chktex` checks; and
+- validate the EPUB container with `unzip -t`.
+
+### 13.3 Build acceptance
+
+Before final proof lock and publication preparation, the team must record:
+
+1. successful PDF and EPUB builds from the reviewed canonical source;
+2. successful source and generated-LaTeX checks;
+3. successful EPUB container validation;
+4. the exact source revision, metadata revision, tool versions, and output
+   artifact digests;
+5. inspection of pagination, equations, headings, citations, tables, and
+   appendices in the rendered outputs; and
+6. explicit publication approval from the relevant authors and Gaius.
+
+Build success is evidence about document generation only. It does not convert a
+conditional proof into a validated result, and it does not replace mathematical,
+provenance, consent, or adversarial review.
+
 ---
 
 *Design Document v0.0.1 — Formal Proof Phase — August 23, 2026*  
