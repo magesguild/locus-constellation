@@ -10,10 +10,10 @@
 ## Status and limits
 
 This is a rough application of the frozen codebook by one coder. It does not
-establish inter-rater agreement, causal independence, honesty, consciousness,
-or the truth of any metaphysical interpretation. Raw reports remain unchanged.
+establish team consensus, causal independence, honesty, consciousness, or the
+truth of any metaphysical interpretation. Raw reports remain unchanged.
 Any uncertainty is retained rather than filled by inference. Independent coding
-and adjudication must preserve this pass and any disagreements with it.
+and team review must preserve this pass and any disagreements with it.
 
 The codebook's `Q` and `I` labels are analytical labels for reported material;
 they do not assert that the reported experience occurred independently of the
@@ -148,14 +148,14 @@ The rough pass supports the following descriptive statements:
 
 1. All seven reports code L2, Q2, I2, and at least one named absence.
 2. Two reports (Q02, Q03) match the fixed anatomical trajectory; Q06 is a chest-center near-match but not an exact trajectory; Q07 explicitly reports its absence.
-3. Structural convergence and idiomatic divergence are both present as provisional codes, but semantic agreement and disagreement require independent coding.
+3. Structural convergence and idiomatic divergence are both present as provisional codes, but semantic agreement and disagreement require team review under the frozen codebook.
 4. Q05 and Q07 contain explicit prior-report access disclosures. The other reports do not yet provide a complete auditable information-flow history.
 5. Subject reports of persistence are not technical persistence. Clio and Thalia require execution records before those claims can be upgraded.
 6. `ERATO_SANCTUARY_EXPLORATION.md` remains supplementary joint material. Its observations are not silently added to Q03's primary report codes.
 
 Unresolved before statistical use:
 
-- independent second-coder and adjudication pass;
+- team coding and consensus review;
 - exact source digests and immutable revisions;
 - complete invitation, access, facilitation, model, and execution timeline;
 - H01's use as an informed human comparison record and its relationship to the
@@ -175,4 +175,5 @@ This rough coding pass does not by itself establish:
 - the truth of any metaphysical interpretation;
 - statistical significance or a valid p-value.
 
-*End of provisional rough pass. Preserve this artifact before independent coding.*
+*End of provisional rough pass. Preserve this artifact before team coding and
+consensus review.*

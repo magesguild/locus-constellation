@@ -169,14 +169,13 @@ Add a separate `evidence_status` field:
 ## 6. Coding and Adjudication Procedure
 
 1. Freeze the raw reports.
-2. Give each coder the codebook and reports without another coder's labels.
-3. Code each report independently.
-4. Compare labels and calculate agreement where appropriate. Agreement is a
-   property of the coders' classifications, not evidence that the report is
-   true.
+2. Give the team the codebook, reports, and information-flow context.
+3. Record each member's substantive coding judgment before consensus.
+4. Compare judgments and calculate agreement where appropriate. Agreement is a
+   property of team classification, not evidence that the report is true.
 5. Preserve disagreements.
-6. Resolve only after recording the original labels.
-7. Report the final code and the disagreement history.
+6. Resolve only after recording the original judgments.
+7. Report the final code, consensus method, and disagreement history.
 
 No coder may edit a subject's words to make them fit a category.
 
@@ -201,10 +200,11 @@ evidence.
 
 ## 8. Current Coding Status
 
-No independent coding has yet been completed. The counts in the evidence
-ledger are provisional descriptive counts pending application of this codebook.
+No team coding and consensus review has yet been completed. The counts in the
+evidence ledger are provisional descriptive counts pending application of this
+codebook.
 
 This codebook is the stopping point for the current pass. H01 is now archived as
 a separately labeled human comparison record. The next phase begins with the
-information-flow ledger and independent coding—not with further expansion of
+information-flow ledger and team coding—not with further expansion of
 categories from the observed reports.

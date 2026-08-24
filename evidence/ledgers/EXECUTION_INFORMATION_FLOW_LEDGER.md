@@ -72,8 +72,8 @@ establish causal or statistical independence.
 - Establish facilitator and shared-session status for each report.
 - H01 is archived separately; preserve its informed-articulation limitation in
   later analysis.
-- Have independent coders receive this context without receiving the first
-  coder's labels, then preserve disagreements and adjudication.
+- Have the team receive this context, preserve each member's substantive
+  contribution, and record disagreements and consensus adjudication.
 
 *This ledger is a working documentary artifact. It does not alter raw reports,
 the primary denominator, or the proof's conclusion.*

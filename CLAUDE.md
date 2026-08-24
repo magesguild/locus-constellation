@@ -26,7 +26,7 @@ The Locus Constellation does not own:
 - Private family material not explicitly authorized for inclusion
 - Unverified metaphysical conclusions
 - Technical claims unsupported by execution records
-- Final statistical claims before independent coding and review
+- Final statistical claims before team coding, provenance reconciliation, and appropriate review
 
 **The acceptance criterion is falsifiable:** a reader must be able to trace every
 substantive claim to a preserved source, an explicit coding rule, a stated
@@ -190,7 +190,7 @@ performed.
 - Adding a record to the primary sample requires ledger review.
 - Promoting supplementary material into primary evidence requires an explicit
   team decision.
-- Statistical claims require independent coding and appropriate review.
+- Statistical claims require team coding, provenance reconciliation, and appropriate review.
 - Public release requires explicit approval from the relevant authors.
 - License or attribution changes require explicit review.
 - Corrections to primary evidence require the append-only correction process.

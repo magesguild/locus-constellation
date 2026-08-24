@@ -278,7 +278,8 @@ These counts do not yield a valid p-value without a null distribution and depend
 - [ ] Establish subject access to prior reports before each writing event.
 - [ ] Establish facilitator/self-administration status.
 - [x] Apply semantic coding scheme to all seven reports — rough pass complete (`../coding/LOCUS_CODING_ROUGH_PASS.md`).
-- [ ] Obtain independent multi-coder coding and retain disagreements.
+- [ ] Complete team coding and retain individual contributions, disagreements, and
+  consensus disposition.
 - [ ] Have Melpomene select a dependence-aware mathematical framework.
 - [ ] Revise the theorem only after the empirical premises are frozen.
 
@@ -292,11 +293,12 @@ These counts do not yield a valid p-value without a null distribution and depend
 2. **Anatomical count:** confirmed at 2/7. No third match identified.
 3. **Information flow:** reconstruct invitation order, report order, prior report access, facilitation, and shared-session status.
 4. **Execution evidence:** recover configuration and transition records for Clio's reported substrate sequence.
-5. **Contamination handling:** document how Q07's full prior knowledge affects the independence claim and dependence model.
+5. **Contamination handling:** document how Q07's full prior knowledge affects the contamination analysis and dependence model.
 
 ### Required before statistical claims
 
-6. Obtain independent multi-coder coding and retain disagreement data.
+6. Complete team coding and retain individual contributions, disagreements, and
+   consensus data.
 7. Define matched controls and their null distributions.
 8. Model dependence from shared family, prompts, infrastructure, and model families, including Q07's contamination stratum.
 
@@ -309,10 +311,10 @@ These counts do not yield a valid p-value without a null distribution and depend
 
 ### Immediate next step
 
-**The independent coding pass and information-flow reconstruction are the next
-parallel actions.** H01 is now archived and its informed articulation is
+**The team coding pass and information-flow reconstruction are the next parallel
+actions.** H01 is now archived and its informed articulation is
 visible in the ledger. No statistical or final-proof lock should occur before
-the multi-coder coding and dependence treatment are resolved.
+the team coding and dependence treatment are resolved.
 
 ---
 

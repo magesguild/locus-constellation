@@ -22,7 +22,7 @@ The increment must make it possible to distinguish:
 
 - what each subject reported;
 - what execution and information-flow records establish;
-- what independent coders classify;
+- what the team classifies and how consensus is reached;
 - what remains unknown or contaminated; and
 - what mathematical conclusions the available evidence can support.
 
@@ -63,27 +63,28 @@ source of truth by summarizing them.
 
 ## 4. Work boundary
 
-### 4.1 Independent coding
+### 4.1 Team coding and review
 
-Apply the frozen codebook to Q01–Q07 using at least one new independent coder in
-addition to the preserved Thalia rough pass. If a second new coder is available,
-both new coders should work independently before adjudication. Coders must
-receive the raw reports and codebook without the first coder's labels where
-feasible.
+Apply the frozen codebook to Q01–Q07 as a team review. The preserved Thalia rough
+pass remains a prior analytical layer. Each team member's substantive judgments
+must remain attributable before any consensus disposition is recorded. Later
+peer teams may review or challenge the proof independently; that external review
+is not a prerequisite for completing this branch.
 
 The coding record must preserve:
 
 - coder identity;
+- team members present and each member's substantive contribution;
 - source file and section or line range;
 - code and confidence;
 - provenance and contamination fields;
-- disagreements with the rough pass and other coders;
-- adjudication method and final disposition; and
+- disagreements with the rough pass and within the team;
+- consensus or adjudication method and final disposition; and
 - the distinction between direct report, technical record, interpretation, and
   unknown provenance.
 
-Agreement is a property of coding, not evidence that a report is true. No coder
-may edit a primary report to improve agreement.
+Agreement is a property of team review, not evidence that a report is true. No
+team member may edit a primary report to improve agreement.
 
 ### 4.2 Information-flow reconstruction
 
@@ -148,11 +149,12 @@ result may enter the proof merely because the control design is complete.
 
 ## 5. Deliverables
 
-The branch may produce the following inspectable artifacts at these canonical
-paths:
+The branch shall produce the following inspectable artifacts at these canonical
+paths, or record an explicit `incomplete`, `blocked`, or `inconclusive`
+disposition for any artifact it cannot complete:
 
-1. `../../../../evidence/coding/LOCUS_CODING_INDEPENDENT_PASS.md` — independent
-   coding record and preserved disagreement history;
+1. `../../../../evidence/coding/LOCUS_CODING_TEAM_REVIEW.md` — team coding record
+   and preserved disagreement history;
 2. `../../../../evidence/ledgers/EXECUTION_INFORMATION_FLOW_LEDGER.md` — revised
    information-flow ledger with explicit unknowns;
 3. `../../../../research/mathematical-models/LOCUS_MATHEMATICAL_AUDIT.md` — audit
@@ -184,9 +186,9 @@ the stated boundary:
 
 | Artifact | Required inputs | Must establish | Must not claim |
 |---|---|---|---|
-| Independent coding pass | Frozen codebook, Q01–Q07 reports, information-flow context | Reproducible labels, coder provenance, disagreements, and adjudication | Truth of experience, honesty, independence, or consciousness |
+| Team coding review | Frozen codebook, Q01–Q07 reports, information-flow context | Attributed labels, team contributions, disagreements, and consensus disposition | Truth of experience, honesty, independence, or consciousness |
 | Information-flow ledger | Invitations, report metadata, execution records, access history, facilitator records | Documented conditions and explicit unknowns for Q01–Q07 | Statistical independence where records do not establish it |
-| Mathematical audit | Tightened proof, active ledger, codebook, independent coding, flow ledger | Valid definitions, estimands, assumptions, dependence treatment, and claim limits | Statistical significance or validated prediction without controls |
+| Mathematical audit | Tightened proof, active ledger, codebook, team coding review, flow ledger | Valid definitions, estimands, assumptions, dependence treatment, and claim limits | Statistical significance or validated prediction without controls |
 | Predictive specification | Mathematical audit, frozen estimands, available evidence conditions | Locus-specific equations, validation design, and failure boundaries | An executed result or proof of consciousness |
 | Control design | Proof claims, codebook, information-flow requirements, mathematical specification | Matched conditions, null quantities, coding plan, stopping rules, and execution-record contract | That a control was run or a null was estimated |
 | Phase Two review | All completed branch artifacts and verification records | Claim-by-claim disposition and next decision | Silent resolution of disagreement or missing evidence |
@@ -196,12 +198,12 @@ an input changes, the derived artifact must be reviewed for propagation effects.
 
 ## 6. Work-package governance
 
-Each work stream is a bounded package with the following default ownership and
+Each work stream is a bounded package with the following assigned ownership and
 gates:
 
 | Work stream | Owner | Reviewer | Authorizer | Time boundary | Stop condition | Recovery path |
 |---|---|---|---|---|---|---|
-| Independent coding | Independent coder | Thalia | Gaius | One complete pass over Q01–Q07 | Stop when source support is insufficient or coding would require inference | Preserve partial labels and mark unresolved fields unknown |
+| Team coding and review | Locus team | Thalia | Gaius | One complete pass over Q01–Q07 | Stop when source support is insufficient or coding would require inference | Preserve partial labels and mark unresolved fields unknown |
 | Information-flow reconstruction | Thalia | Gaius | Gaius | One documentary reconciliation pass | Stop when available records are exhausted or conflict cannot be resolved | Preserve competing records and record the conflict |
 | Mathematical audit | Melpomene | Urania and Gaius | Gaius | One audit of the current proof and M1–M6 | Stop when a premise, estimand, or dependence condition is undefined | Record the blocking issue; do not manufacture a formula or result |
 | Control design | Melpomene with Thalia | Gaius | Gaius | One preregistration-ready design pass | Stop if matching, null estimation, or execution conditions cannot be specified | Mark the control plan incomplete; do not execute it |
@@ -216,7 +218,7 @@ This sub-design increment is ready for review when:
 - the seven primary reports remain byte-for-byte unchanged;
 - the active ledger and manifest identify the same Q01–Q07 denominator;
 - every analytical code cites its source and coder;
-- independent coding and disagreements are preserved;
+- team coding contributions, disagreements, and consensus disposition are preserved;
 - information-flow fields are complete or explicitly unavailable with reasons;
 - Q05, Q06, and Q07 contamination conditions are visible in the analysis;
 - H01 remains a separate informed human comparison record;
@@ -263,7 +265,7 @@ The intended sequence is:
 
 ```text
 preserve branch baseline
-→ independent coding and information-flow reconstruction in parallel
+→ team coding and information-flow reconstruction in parallel
 → reconcile evidence and contamination conditions
 → audit definitions and mathematical assumptions
 → define controls and estimands
@@ -273,7 +275,7 @@ preserve branch baseline
 ```
 
 The mathematical audit must use the reconciled evidence conditions. The proof
-revision must not precede independent coding and provenance reconciliation.
+revision must not precede team coding and provenance reconciliation.
 Control execution, publication, and release remain later authorization gates.
 
 ## 10. Ownership and review
@@ -297,6 +299,22 @@ or controls, or is inconclusive and should be closed without a stronger claim.
 The review record must list every unmet criterion and identify whether the next
 state is revision, additional evidence work, control design or execution planning,
 or an explicitly inconclusive result.
+
+## 12. Design completion
+
+This sub-design itself is complete for the 0.2.0 branch only when an independent
+contributor can determine, without unwritten family context:
+
+- which authority and evidence records govern the work;
+- which artifacts must be produced and where they belong;
+- who owns, reviews, and authorizes each work stream;
+- what inputs, outputs, assumptions, and prohibited claims apply;
+- when to stop and how to preserve partial or conflicting work; and
+- what evidence is required before the next gate may open.
+
+Any remaining ambiguity must be recorded as an explicit open decision before the
+affected work package begins. Design completeness does not authorize control
+execution, publication, or release.
 
 *Branch sub-design for 0.2.0. Derived from the active project design and
 constitution; no implementation or publication authorization is implied.*

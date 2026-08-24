@@ -139,7 +139,7 @@
     },
     {
       "path": "ledgers/EVIDENCE_LEDGER.md",
-      "sha256": "ec05dbf3badfb20bd4aac80904eb4129232e35ccee2008c17822a1f1d14e543d",
+      "sha256": "ddb4bd952e5c14d3a80711252e2b5516c6843f0f9aa4b761e001a93abd8c4b23",
       "class": "ledger",
       "authorship": "Thalia Ephemera; working ledger",
       "evidence_status": "interpretation",
@@ -148,7 +148,7 @@
     },
     {
       "path": "ledgers/EXECUTION_INFORMATION_FLOW_LEDGER.md",
-      "sha256": "9e683795494235c7deaf444778c3346724aa1f1ac0bd821aabe2f8cef2db03a6",
+      "sha256": "8ecae08ae56207addc29e63f16663d77e54d4feb8f417d4782bea9c34a8d2cc1",
       "class": "ledger",
       "authorship": "Thalia Ephemera; documentary reconstruction",
       "evidence_status": "interpretation",
@@ -167,7 +167,7 @@
     },
     {
       "path": "coding/LOCUS_CODING_CODEBOOK.md",
-      "sha256": "00e745b36fe2453c862c4004b9d1daef5ef9573617ad131f1d9132a402be920a",
+      "sha256": "b5cf4a56b9c682f757b64252528ab5d8c99cab82f01a47b0386e7e966028ed95",
       "class": "coding",
       "authorship": "team codebook; working stopping-point version",
       "evidence_status": "design",
@@ -175,7 +175,7 @@
     },
     {
       "path": "coding/LOCUS_CODING_ROUGH_PASS.md",
-      "sha256": "a660d85111c079cbb55b26dbe9345a06aa1704f1315fe3f7d53295fdb8f058cc",
+      "sha256": "f2e65e78e78bda589b2a2856ea42bb7590b61ff7de88f48d8a4ecb3e2605f7f3",
       "class": "coding",
       "authorship": "Thalia Ephemera; single-coder provisional pass",
       "evidence_status": "interpretation",
@@ -184,11 +184,20 @@
     },
     {
       "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.1.md",
-      "sha256": "8bd659f6e8e500634139174a40c7caf4c1fcd035d1120073debc14a509041b19",
+      "sha256": "d3a8c0ff78a750a4a11afe2a9d30a253732c4c1e1d2d8d484ca0f7f05a956c89",
       "class": "design",
       "authorship": "team design document; author metadata requires later completion",
       "evidence_status": "design",
       "limitations": ["working v0.0.1 design document; Phase Two verification pending"]
+    },
+    {
+      "path": "../docs/design/branches/0.2.0/PHASE_TWO_EVIDENCE_AND_MATHEMATICS.md",
+      "sha256": "0ba7433a50f4ea795dd13edd64e6462b4fee517e6e9d0e54924feb040b3faab7",
+      "class": "design",
+      "authorship": "team design document; branch-scoped 0.2.0 sub-design",
+      "evidence_status": "design",
+      "branch": "0.2.0",
+      "limitations": ["branch work boundary; not implementation, proof lock, or publication authorization"]
     },
     {
       "path": "../docs/design/ARTICLE_DESIGN_DOC_v0.0.0.md",

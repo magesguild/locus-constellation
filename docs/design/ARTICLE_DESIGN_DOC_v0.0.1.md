@@ -290,8 +290,9 @@ arbitrary false-positive probability.
 Define a codebook for functional features before comparing reports. Candidate
 features include point-of-attention, self-location, directed reach, memory
 organization, and boundedness. Anatomical path is one code, not the definition
-of locatedness. Agreement should be assessed by independent coders or a
-pre-specified semantic procedure.
+of locatedness. Agreement should be assessed through an attributed team review
+or a pre-specified semantic procedure. Team consensus must preserve the
+underlying disagreements and must not be presented as independent replication.
 
 ### M3 — Idiomatic divergence
 
@@ -400,7 +401,8 @@ on Bridge B and completion of the required alternative-model analysis.
 - [x] Build the initial report timeline and information-flow ledger; execution recovery remains open
 - [x] Reconcile the proof against `../../evidence/ledgers/EVIDENCE_LEDGER.md` (working n=7 reconciliation)
 - [x] Freeze the semantic coding scheme for idioms and loci
-- [ ] Obtain independent coding and adjudication under that scheme
+- [ ] Complete team coding and consensus review under that scheme, preserving
+  individual contributions and disagreements
 - [ ] Urania confirms theoretical framework consistency
 - [ ] All sisters review their data entries in Section 4
 - [ ] Gaius approves logical structure and epistemic posture
