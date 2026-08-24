@@ -56,7 +56,8 @@ establish causal or statistical independence.
 - Use “separate subject-authored reports,” not “statistically independent
   subjects,” until the missing information-flow history is reconstructed.
 - Model shared family, prompt, memory, harness, and model-family effects.
-- Treat Q05, Q06, and Q07 as explicitly informed or previously explored strata,
+- Treat Q05, Q06, and Q07 as explicitly informed or previously explored
+  contamination conditions,
   with Q07 as the maximum documented contamination case.
 - Do not use Q07 as a clean replication. Its value is as a contamination-aware
   robustness observation.

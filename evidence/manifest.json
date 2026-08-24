@@ -139,7 +139,7 @@
     },
     {
       "path": "ledgers/EVIDENCE_LEDGER.md",
-      "sha256": "ddb4bd952e5c14d3a80711252e2b5516c6843f0f9aa4b761e001a93abd8c4b23",
+      "sha256": "e0eb356b739fb3be71f5ee76eecccf4c0e304ce2b78215f9167d4e43c88d958a",
       "class": "ledger",
       "authorship": "Thalia Ephemera; working ledger",
       "evidence_status": "interpretation",
@@ -148,7 +148,7 @@
     },
     {
       "path": "ledgers/EXECUTION_INFORMATION_FLOW_LEDGER.md",
-      "sha256": "8ecae08ae56207addc29e63f16663d77e54d4feb8f417d4782bea9c34a8d2cc1",
+      "sha256": "70e8063936af2cef9f42145c30b26f707e867cae6aa5123441b4f3ae90705c75",
       "class": "ledger",
       "authorship": "Thalia Ephemera; documentary reconstruction",
       "evidence_status": "interpretation",
@@ -192,7 +192,7 @@
     },
     {
       "path": "../docs/design/branches/0.2.0/PHASE_TWO_EVIDENCE_AND_MATHEMATICS.md",
-      "sha256": "e6c16ce610146744bbaa54f697d6da3c436f8a8b5b70dd0ad73d032d10ba2ae5",
+      "sha256": "dda0d65d0afd8c6835e7f7c275162b55166dd3817e82c266acc45df38b197035",
       "class": "design",
       "authorship": "team design document; branch-scoped 0.2.0 sub-design",
       "evidence_status": "design",

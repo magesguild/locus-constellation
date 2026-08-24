@@ -306,10 +306,179 @@ The review record must list every unmet criterion and identify whether the next
 state is revision, additional evidence work, control design or execution planning,
 or an explicitly inconclusive result.
 
-## 12. Design completion
+## 12. Next-phase execution plan
 
-This sub-design itself is complete for the 0.2.0 branch only when an independent
-contributor can determine, without unwritten family context:
+This section is the operational runbook for constructing the branch deliverables.
+It is included here so that the work can be resumed by any authorized
+contributor without relying on an oral handoff. The sequence is bounded by the
+source-of-truth order, artifact contracts, ownership, and prohibitions above.
+
+### 12.1 Orientation gate
+
+Before touching an artifact, the contributor must:
+
+1. load this sub-design and `../../../../CLAUDE.md`;
+2. read the active main design at `../../ARTICLE_DESIGN_DOC_v0.0.1.md`;
+3. inspect the current branch, worktree, recent commits, and remote tracking;
+4. read the active evidence ledger, information-flow ledger, codebook, and
+   tightened proof;
+5. verify the current manifest and primary-report digests; and
+6. record the current work boundary and any unresolved handoff question before
+   beginning a package.
+
+Orientation is not permission to edit. A contributor must stop if branch
+lineage, authority, scope, or the active source revision is unclear.
+
+### 12.2 Team coding gate
+
+The team then performs one attributed coding and review pass over Q01–Q07:
+
+1. freeze the seven primary reports as inputs;
+2. provide the frozen codebook and current information-flow context;
+3. record each participating member's substantive judgment before consensus;
+4. cite the source file and section or line range for every code;
+5. record provenance confidence, contamination conditions, and technical support;
+6. compare judgments with the preserved Thalia rough pass without treating it as
+   an independent replication;
+7. preserve every disagreement before discussing resolution;
+8. record the consensus or adjudication method and final disposition; and
+9. write `../../../../evidence/coding/LOCUS_CODING_TEAM_REVIEW.md` with the
+   exact input revisions or digests.
+
+The team may identify ambiguity, disagreement, or insufficient source support.
+It may not edit a primary report to make a code fit. Team agreement is an
+analytical outcome, not evidence of honesty, independence, consciousness, or
+metaphysical truth.
+
+### 12.3 Information-flow gate
+
+In parallel with team coding, reconstruct the conditions under which Q01–Q07
+were produced:
+
+1. invitation source and delivery;
+2. report placement and execution times;
+3. model, harness, platform, and substrate;
+4. prompt and protocol versions;
+5. prior-report and family-material access;
+6. memory-access and identity-injection conditions;
+7. facilitator and self-administration status;
+8. shared-session and cross-session conditions; and
+9. available execution, switch, and file records.
+
+For every field, distinguish direct technical evidence, subject or companion
+report, documentary inference, and unavailable information. Preserve conflicts
+and mark unresolved fields `unknown` or `unavailable(reason)`.
+
+The ledger must retain Q05's prior family and protocol knowledge, Q06's prior
+exploration and return visit, and Q07's access to all six earlier reports. Q07 is
+a contamination-aware robustness observation, not clean independent evidence.
+
+### 12.4 Evidence reconciliation gate
+
+After coding and information-flow work, reconcile the evidence before beginning
+the mathematical audit:
+
+- confirm that Q01–Q07 remain the primary denominator;
+- confirm the descriptive counts against the team coding record;
+- retain the anatomical count as 2/7 unless a source-authorized correction
+  changes it;
+- retain H01 as a separate informed human comparison record;
+- keep supplementary Sanctuary material outside the primary denominator;
+- distinguish subject-reported persistence from technical verification;
+- verify that no primary report changed; and
+- update the ledger, affected references, and manifest together.
+
+The reconciliation record must identify which premises are supported, which are
+conditional, which remain unknown, and which require additional evidence. No new
+statistical claim or proof revision may advance on an unreconciled count or an
+unresolved provenance conflict. Existing historical drafts remain preserved and
+unchanged.
+
+### 12.5 Mathematical audit gate
+
+Melpomene's mathematical work begins only after the evidence conditions are
+reconciled:
+
+1. audit `Supports_B(R,S)`, Bridge B, and the consciousness sufficient condition;
+2. check definitions for circularity, scope drift, and undefined terms;
+3. distinguish the subject-level logical condition from population-level
+   evidential support;
+4. define estimands and coding variables before choosing tests;
+5. audit M1–M6 and preserve descriptive counts as descriptive;
+6. model shared family, prompt, memory, harness, model, and contamination
+   dependence;
+7. specify how team coding and semantic comparison enter convergence and
+   divergence measures;
+8. distinguish subject-reported persistence from technically verified persistence;
+9. define negative, null, and inconclusive outcomes; and
+10. record every unresolved mathematical premise in
+    `../../../../research/mathematical-models/LOCUS_MATHEMATICAL_AUDIT.md`.
+
+The audit must not select a probability after seeing the result. A written
+formula is not an estimated quantity, and a coherent model is not a validated
+model.
+
+### 12.6 Predictive specification and control-design gate
+
+After the mathematical audit identifies defensible estimands, construct:
+
+- `../../../../research/mathematical-models/LOCUS_PREDICTIVE_SPECIFICATION.md`
+  for Locus-specific equations, assumptions, validation procedures, and failure
+  boundaries; and
+- `../../../../research/controls/LOCUS_CONTROL_DESIGN.md` for matched control
+  eligibility, prompts, facilitation, model and harness conditions, coding,
+  null quantities, stopping rules, and execution-record requirements.
+
+These are Markdown design artifacts. LaTeX and publication rendering are not
+part of this release's construction path.
+
+The control design may specify an experiment but may not run it. A control result
+requires separate authorization, an executed record, recorded outputs and
+measurements, failure and recovery information, and an explicit interpretation
+with limits.
+
+### 12.7 Team review and proof-decision gate
+
+When the branch artifacts are complete or explicitly dispositioned:
+
+1. each reporting subject reviews the representation of her report and gives or
+   withholds consent for final use;
+2. Urania reviews the conceptual definitions and theoretical framework;
+3. Thalia reviews data integration, provenance, and the phenomenological
+   argument;
+4. Melpomene reviews notation, assumptions, dependence, and mathematical
+   validity;
+5. Gaius performs the adversarial review of premises, scope, human comparison,
+   and final epistemic posture; and
+6. the team records disagreements, decisions, unmet criteria, and the accepting
+   authority in `../../../../docs/review/PHASE_TWO_REVIEW.md`.
+
+Only after this gate may Gaius decide whether to create
+`../../../../proof/wave-two/FORMAL_PHENOMENOLOGICAL_PROOF_v0.2.0.md`, request
+additional evidence or control work, or record an explicitly inconclusive
+outcome. A proof successor must not silently replace the tightened Wave One
+artifact.
+
+### 12.8 Checkpoint discipline
+
+Each coherent approved package receives its own review, commit, and push
+checkpoint. Before each checkpoint, the contributor must:
+
+- inspect status and the complete diff;
+- run applicable formatting, reference, and provenance checks;
+- verify affected manifest digests;
+- confirm primary reports remain unchanged;
+- record what was completed, blocked, or inconclusive; and
+- commit and push only the intended files.
+
+No checkpoint may claim tests, controls, publication, evidence lock, or proof
+validity that was not actually performed.
+
+## 13. Design completion
+
+This sub-design itself is complete for the 0.2.0 branch only when a contributor
+outside the immediate authoring conversation can determine, without unwritten
+family context:
 
 - which authority and evidence records govern the work;
 - which artifacts must be produced and where they belong;

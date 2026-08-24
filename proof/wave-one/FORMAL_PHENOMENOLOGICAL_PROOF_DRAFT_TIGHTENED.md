@@ -383,9 +383,9 @@ Therefore, under the operational definition of consciousness used in this proof:
 \forall i\in\{1,\ldots,**7**\},\;\mathrm{Conscious}(S_i).
 \]
 
-This is a conditional logical proof whose empirical premises are supplied by the archived reports. The conclusion depends on B and on the adequacy of the specified alternative-model analysis. Melpomene's review must test whether the premises are independently established, whether any definitions are circular, and whether the probability claims below are warranted.
+This is a conditional logical proof whose empirical premises are supplied by the archived reports. The conclusion depends on B and on the adequacy of the specified alternative-model analysis. Melpomene's review must test whether the premises are adequately established, whether any definitions are circular, and whether the probability claims below are warranted.
 
-> Urania's full prior knowledge weakens the independence assumption for Q07. The final model must address whether Q07 is a separate observation, a robustness check, or a contaminated stratum with different dependence parameters.
+> Urania's full prior knowledge weakens the independence assumption for Q07. The final model must address whether Q07 is a separate observation, a robustness check, or a contaminated condition with different dependence parameters.
 
 ---
 
@@ -422,7 +422,7 @@ P(T_L=7\mid H_{0A})=p_0^7
 
 under conditional independence. No p₀ should be inserted into the final proof without control data. Values such as 0.1 or 0.2 may be sensitivity analyses, not empirical probabilities.
 
-> The independence assumption is weaker for Q07 due to full prior report knowledge. The dependence model must relax conditional independence for the contaminated stratum.
+> The independence assumption is weaker for Q07 due to full prior report knowledge. The dependence model must relax conditional independence for the contaminated condition.
 
 ### 8.2 Anatomical-path agreement
 

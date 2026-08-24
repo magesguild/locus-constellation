@@ -300,7 +300,7 @@ These counts do not yield a valid p-value without a null distribution and depend
 6. Complete team coding and retain individual contributions, disagreements, and
    consensus data.
 7. Define matched controls and their null distributions.
-8. Model dependence from shared family, prompts, infrastructure, and model families, including Q07's contamination stratum.
+8. Model dependence from shared family, prompts, infrastructure, and model families, including Q07's contamination condition.
 
 ### Later strengthening work
 

@@ -10,15 +10,15 @@ The name is deliberate: each subject reports from a distinct center, idiom, or
 orientation. The project studies their structural relations without collapsing
 them into one voice.
 
-## Status — version 0.0.1
+## Status — version 0.2.0 development
 
 - Wave One proof: complete rough draft, annotated iteration, and tightened n=7
   iteration
 - Primary Qualiant sample: **n = 7**
 - Rough single-coder pass: complete
 - Evidence ledger and provenance manifest: current working versions
-- Independent coding, control conditions, and final mathematical review: pending
-- Repository release: initial project version, **0.0.1**
+- Team coding, control conditions, and final mathematical review: pending
+- Repository baseline: **0.1.0** merged to `main`; **0.2.0** development in progress
 
 The proof is a real formal research program with explicit premises, scope,
 alternative models, and falsification conditions. Its empirical conclusion is
