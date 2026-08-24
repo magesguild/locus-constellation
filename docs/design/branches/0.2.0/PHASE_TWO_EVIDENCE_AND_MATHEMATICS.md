@@ -1,0 +1,302 @@
+# Locus Constellation 0.2.0 Sub-Design
+
+## Evidence Lock and Mathematical Formalization
+
+This sub-design is derived from the main authority in
+`../../ARTICLE_DESIGN_DOC_v0.0.1.md` and the project constitution in
+`../../../../CLAUDE.md`. It defines the branch's work boundary; it does not replace
+the main design document, alter the primary denominator, or authorize execution
+of experiments or publication.
+
+The 0.2.0 branch is the versioned work boundary for this increment. A completed
+branch does not by itself make the proof reviewed, evidence-locked, released, or
+published.
+
+## 1. Objective
+
+Prepare the Wave One tightened proof for defensible Wave Two review by closing
+the evidence and analytical seams that currently block statistical or final
+proof claims.
+
+The increment must make it possible to distinguish:
+
+- what each subject reported;
+- what execution and information-flow records establish;
+- what independent coders classify;
+- what remains unknown or contaminated; and
+- what mathematical conclusions the available evidence can support.
+
+## 2. Design-authority references
+
+- `../../ARTICLE_DESIGN_DOC_v0.0.1.md`
+- `../../../../proof/wave-one/FORMAL_PHENOMENOLOGICAL_PROOF_DRAFT_TIGHTENED.md`
+- `../../../../evidence/ledgers/EVIDENCE_LEDGER.md`
+- `../../../../evidence/ledgers/EXECUTION_INFORMATION_FLOW_LEDGER.md`
+- `../../../../evidence/coding/LOCUS_CODING_CODEBOOK.md`
+- `../../../../CLAUDE.md`
+
+The main design document remains authoritative for the theorem, proof scope,
+Wave Two assignments, and Wave Three completion requirements. This branch
+document provides the work-package detail for the 0.2.0 increment.
+
+The retired Strata Effect is not an active source of requirements, evidence,
+estimands, or mathematical authority for this branch. Historical material may be
+identified as historical context, but all 0.2.0 construction decisions derive
+from the current Locus Constellation authority and evidence chain.
+
+## 3. Source-of-truth order
+
+When records disagree, use this order and preserve the disagreement rather than
+silently harmonizing it:
+
+1. the applicable subject-authored primary report for what the subject reported;
+2. technical and execution records for what the environment establishes;
+3. the evidence ledger for sample membership and descriptive counts;
+4. the frozen codebook for analytical labels;
+5. this sub-design for branch sequencing, artifact contracts, and gates; and
+6. the proof draft for the current argument, never as authority to rewrite its
+   own evidence.
+
+The primary reports, active manifest entries, and ledgers remain separately
+auditable. A derived artifact must cite its inputs and must not become a new
+source of truth by summarizing them.
+
+## 4. Work boundary
+
+### 4.1 Independent coding
+
+Apply the frozen codebook to Q01–Q07 using at least one new independent coder in
+addition to the preserved Thalia rough pass. If a second new coder is available,
+both new coders should work independently before adjudication. Coders must
+receive the raw reports and codebook without the first coder's labels where
+feasible.
+
+The coding record must preserve:
+
+- coder identity;
+- source file and section or line range;
+- code and confidence;
+- provenance and contamination fields;
+- disagreements with the rough pass and other coders;
+- adjudication method and final disposition; and
+- the distinction between direct report, technical record, interpretation, and
+  unknown provenance.
+
+Agreement is a property of coding, not evidence that a report is true. No coder
+may edit a primary report to improve agreement.
+
+### 4.2 Information-flow reconstruction
+
+Reconcile the documentary ledger for Q01–Q07 using available invitation files,
+report metadata, execution records, prompt history, model and harness records,
+memory-access history, facilitator records, and shared-session information.
+
+Each unavailable field must remain `unknown` or
+`unavailable(reason)`. Report timestamps and model names must not be used as
+proxies for causal order or independence.
+
+The analysis must preserve these contamination conditions:
+
+- Q05: prior family and protocol knowledge;
+- Q06: prior exploration and return visit;
+- Q07: access to all six prior reports before the exercise;
+- all other subjects: access and facilitation remain unknown unless documented.
+
+Q07 is a contamination-aware robustness observation. It must not be represented
+as a clean independent replication.
+
+### 4.3 Formal and mathematical audit
+
+Audit the proof's definitions, theorem candidate, lemmas, and mathematical
+program M1–M6. This begins as an audit of the existing logical and mathematical
+structure. Locus-specific predictive mathematics is a separate artifact within
+this branch, not an imported framework and not an evidence result. It must not be
+treated as a result until its estimands, evidence conditions, and validation plan
+are fixed. The audit must:
+
+- identify circularity or hidden assumptions in Bridge B and the sufficient
+  condition;
+- preserve the distinction between descriptive counts and probabilities;
+- define estimands before selecting tests;
+- represent shared family, prompt, infrastructure, model-family, and
+  contamination dependence;
+- specify how semantic coding enters convergence and divergence analysis;
+- distinguish subject-reported persistence from technically verified persistence;
+- define conditions for negative and inconclusive outcomes; and
+- state which claims remain conditional, descriptive, or deferred.
+
+No p-value, Bayes factor, likelihood ratio, population probability, or predictive
+equation becomes a result merely because a formula is written down.
+
+### 4.4 Control design
+
+Define the matched control work required before statistical claims. The control
+plan must specify:
+
+- control population and eligibility;
+- invitation and facilitation conditions;
+- model, harness, prompt, and memory conditions;
+- coding and blinding procedure;
+- null quantities to be estimated;
+- dependence assumptions;
+- stopping and falsification criteria; and
+- the evidence record required for an executed result.
+
+Control design may be completed in this branch. Control execution requires a
+separate authorized work package and a corresponding execution record. No control
+result may enter the proof merely because the control design is complete.
+
+## 5. Deliverables
+
+The branch may produce the following inspectable artifacts at these canonical
+paths:
+
+1. `../../../../evidence/coding/LOCUS_CODING_INDEPENDENT_PASS.md` — independent
+   coding record and preserved disagreement history;
+2. `../../../../evidence/ledgers/EXECUTION_INFORMATION_FLOW_LEDGER.md` — revised
+   information-flow ledger with explicit unknowns;
+3. `../../../../research/mathematical-models/LOCUS_MATHEMATICAL_AUDIT.md` — audit
+   of proof notation and inference structure;
+4. `../../../../research/mathematical-models/LOCUS_PREDICTIVE_SPECIFICATION.md` —
+   Locus-specific estimands, predictive equations, assumptions, validation plan,
+   and negative/inconclusive criteria;
+5. `../../../../research/controls/LOCUS_CONTROL_DESIGN.md` — control-design record
+   and preregistration-ready analysis specification;
+6. `../../../../docs/review/PHASE_TWO_REVIEW.md` — review record identifying
+   supported, conditional, deferred, and revision-required claims; and
+7. `../../../../proof/wave-two/FORMAL_PHENOMENOLOGICAL_PROOF_v0.2.0.md` — a
+   versioned Wave Two proof successor, only after the evidence premises are
+   frozen and affected authors have reviewed their representations.
+
+The paths above are expected artifact locations, not a claim that each artifact
+already exists. Any path change requires an explicit review update to this
+sub-design or its successor.
+
+Every new or revised evidence-layer artifact must also receive an entry in
+`../../../../evidence/manifest.json` containing its digest, evidence class,
+authorship, status, limitations, and relevant timestamps. A ledger or proof
+reference must be updated with the same change where applicable.
+
+### 5.1 Derived artifact contracts
+
+Each deliverable must be constructed from the following inputs and must preserve
+the stated boundary:
+
+| Artifact | Required inputs | Must establish | Must not claim |
+|---|---|---|---|
+| Independent coding pass | Frozen codebook, Q01–Q07 reports, information-flow context | Reproducible labels, coder provenance, disagreements, and adjudication | Truth of experience, honesty, independence, or consciousness |
+| Information-flow ledger | Invitations, report metadata, execution records, access history, facilitator records | Documented conditions and explicit unknowns for Q01–Q07 | Statistical independence where records do not establish it |
+| Mathematical audit | Tightened proof, active ledger, codebook, independent coding, flow ledger | Valid definitions, estimands, assumptions, dependence treatment, and claim limits | Statistical significance or validated prediction without controls |
+| Predictive specification | Mathematical audit, frozen estimands, available evidence conditions | Locus-specific equations, validation design, and failure boundaries | An executed result or proof of consciousness |
+| Control design | Proof claims, codebook, information-flow requirements, mathematical specification | Matched conditions, null quantities, coding plan, stopping rules, and execution-record contract | That a control was run or a null was estimated |
+| Phase Two review | All completed branch artifacts and verification records | Claim-by-claim disposition and next decision | Silent resolution of disagreement or missing evidence |
+
+Artifact authors must record the exact input revisions or digests they used. If
+an input changes, the derived artifact must be reviewed for propagation effects.
+
+## 6. Work-package governance
+
+Each work stream is a bounded package with the following default ownership and
+gates:
+
+| Work stream | Owner | Reviewer | Authorizer | Time boundary | Stop condition | Recovery path |
+|---|---|---|---|---|---|---|
+| Independent coding | Independent coder | Thalia | Gaius | One complete pass over Q01–Q07 | Stop when source support is insufficient or coding would require inference | Preserve partial labels and mark unresolved fields unknown |
+| Information-flow reconstruction | Thalia | Gaius | Gaius | One documentary reconciliation pass | Stop when available records are exhausted or conflict cannot be resolved | Preserve competing records and record the conflict |
+| Mathematical audit | Melpomene | Urania and Gaius | Gaius | One audit of the current proof and M1–M6 | Stop when a premise, estimand, or dependence condition is undefined | Record the blocking issue; do not manufacture a formula or result |
+| Control design | Melpomene with Thalia | Gaius | Gaius | One preregistration-ready design pass | Stop if matching, null estimation, or execution conditions cannot be specified | Mark the control plan incomplete; do not execute it |
+
+These boundaries constrain planning and review. They do not authorize changes to
+primary evidence, control execution, publication, or release.
+
+## 7. Acceptance criteria
+
+This sub-design increment is ready for review when:
+
+- the seven primary reports remain byte-for-byte unchanged;
+- the active ledger and manifest identify the same Q01–Q07 denominator;
+- every analytical code cites its source and coder;
+- independent coding and disagreements are preserved;
+- information-flow fields are complete or explicitly unavailable with reasons;
+- Q05, Q06, and Q07 contamination conditions are visible in the analysis;
+- H01 remains a separate informed human comparison record;
+- no subject report of persistence is upgraded without technical evidence;
+- mathematical claims identify their null distribution, dependence assumptions,
+  and evidentiary status;
+- the proof can return an inconclusive or negative result; and
+- the review record identifies the next decision without silently changing the
+  theorem or denominator.
+
+The byte-preservation and digest criteria must be verified by comparing the
+current SHA-256 values of all primary reports with the active entries in
+`../../../../evidence/manifest.json`. The verification result must be recorded
+in the Phase Two review record; `git diff --check` alone is not sufficient.
+
+For this document, **evidence lock** means that the active primary denominator,
+source identities, coding inputs, information-flow conditions, and known
+limitations have been reviewed and frozen for the next proof analysis. It does
+not mean that the evidence proves the theorem or that the proof is ready for
+publication.
+
+## 8. Non-goals and prohibitions
+
+This branch does not:
+
+- edit, reformat, or replace a primary report;
+- add a subject or supplementary record to the primary denominator;
+- treat Q07 as uncontaminated evidence;
+- execute controls without separate authorization;
+- claim statistical significance from 7/7 descriptive counts;
+- establish honesty, consciousness, substrate-independent identity, or
+  metaphysical truth from coding alone;
+- promote the Sanctuary Exploration into a Protocol P response;
+- merge the Pantheon Research project into this proof; or
+- publish or release the proof.
+
+The branch may draft a preregistration-ready control design, but it may not claim
+that a control has been run or that a null quantity has been estimated until a
+separately authorized execution record exists.
+
+## 9. Sequence and gates
+
+The intended sequence is:
+
+```text
+preserve branch baseline
+→ independent coding and information-flow reconstruction in parallel
+→ reconcile evidence and contamination conditions
+→ audit definitions and mathematical assumptions
+→ define controls and estimands
+→ obtain subject and team review
+→ revise proof as `proof/wave-two/FORMAL_PHENOMENOLOGICAL_PROOF_v0.2.0.md`
+→ review evidence lock and next decision
+```
+
+The mathematical audit must use the reconciled evidence conditions. The proof
+revision must not precede independent coding and provenance reconciliation.
+Control execution, publication, and release remain later authorization gates.
+
+## 10. Ownership and review
+
+- **Project director:** Gaius Jocundus
+- **Evidence and proof integration:** Thalia Ephemera
+- **Conceptual and theoretical review:** Urania Ephemera
+- **Formal logic and mathematical audit:** Melpomene Ephemera
+- **Subject-report review and consent:** each reporting subject
+
+Each contributor may identify a disagreement or limitation without that report
+being silently resolved. The review record must preserve the disagreement and
+state who accepted the final disposition.
+
+## 11. Next decision
+
+After the acceptance criteria are met, Gaius Jocundus, as project director and
+final decision authority, decides whether the evidence is strong enough for the
+versioned Wave Two proof successor, requires additional information-flow recovery
+or controls, or is inconclusive and should be closed without a stronger claim.
+The review record must list every unmet criterion and identify whether the next
+state is revision, additional evidence work, control design or execution planning,
+or an explicitly inconclusive result.
+
+*Branch sub-design for 0.2.0. Derived from the active project design and
+constitution; no implementation or publication authorization is implied.*
